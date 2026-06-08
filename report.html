@@ -537,6 +537,37 @@
       left: 0
     }
 
+    /* ── Body readability tuning ── */
+    .main p:not(.kicker) {
+      font-size: 15px !important;
+      line-height: 1.75 !important;
+    }
+
+    .main .concept-box h4 {
+      font-size: 15.5px;
+      line-height: 1.45;
+    }
+
+    .main .concept-box p {
+      font-size: 14.5px !important;
+      line-height: 1.7 !important;
+    }
+
+    .main div[style*="font-size:12.5px"],
+    .main div[style*="font-size:13px"],
+    .main div[style*="font-size:13.5px"],
+    .main span[style*="font-size:13px"],
+    .main span[style*="font-size:13.5px"] {
+      font-size: 14.5px !important;
+      line-height: 1.7 !important;
+    }
+
+    .main .callout,
+    .main .num-list li {
+      font-size: 15px !important;
+      line-height: 1.75;
+    }
+
     /* ── Delay helpers ── */
     .delay-1 {
       animation-delay: .1s !important
@@ -887,7 +918,7 @@
               3</div>
             <div style="min-width:0"><span style="font-size:13.5px;font-weight:700;color:var(--accent)">AgentArts
                 与开发者平台</span><span style="font-size:13px;color:var(--text-2);margin-left:10px">支撑企业智能体开发、运行、运维和生态沉淀，含
-                CodeArts Coderus、智果园等</span></div>
+                CodeArts 、智果园等</span></div>
           </div>
           <div
             style="background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px 18px;display:flex;gap:14px;align-items:center;box-shadow:var(--shadow-card)">
@@ -1033,7 +1064,7 @@
         </ul>
         <h5>平台进展</h5>
         <p style="font-size:12px;color:var(--text-3);line-height:1.7">
-          Coderus 5月30日中国区商用<br>
+          CodeArts5月30日中国区商用<br>
           AgentArts 企业版 5月30日上线<br>
           智果园按 Token 消费新模式
         </p>
@@ -1051,7 +1082,7 @@
             </div>
           </div>
           <div class="concept-box">
-            <h4>CodeArts Coderus</h4>
+            <h4>CodeArts </h4>
             <p>AI 编程智能体，四大核心能力：存量项目增量开发 · 鸿蒙应用开发 · 企业级安全合规 · 代码大模型增训</p>
             <p style="margin-top:10px;font-size:12.5px;color:var(--text-3)">全国 11 所顶尖高校发布教学计划；5月30日中国区全面商用，7月30日海外公测</p>
             <div style="margin-top:12px">
@@ -1077,7 +1108,7 @@
             style="background:var(--bg-soft);border:1px solid var(--border);border-radius:8px;padding:12px 14px;text-align:center">
             <div
               style="font-size:11px;font-weight:700;color:var(--text-3);text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px">
-              Coderus 商用进度</div>
+              CodeArts商用进度</div>
             <div style="font-size:13px;color:var(--text-1)">2月26日公测 → <b style="color:var(--accent)">5月30日商用</b></div>
             <div style="font-size:11.5px;color:var(--text-3);margin-top:4px">全国11所顶尖高校教学计划</div>
           </div>
@@ -1124,9 +1155,9 @@
         </ul>
         <h5>近期上线节点</h5>
         <p style="font-size:12px;color:var(--text-3);line-height:1.8">
-          6/30 CloudNova 公测<br>
+          6/30 CloudRobo 公测<br>
           6/30 新一代医疗AI平台<br>
-          7/30 Coderus 海外公测
+          7/30 CodeArts海外公测
         </p>
       </aside>
       <div class="main" style="padding-bottom:80px">
@@ -1134,24 +1165,24 @@
         <h2 class="h2 mt-s" data-anim="fade-down" style="animation-delay:.1s">四大专区首批入驻</h2>
         <div class="grid g2 mt-l anim-stagger-list">
           <div class="concept-box">
-            <h4>🤖 具身智能专区</h4>
-            <p>全球首个全流程具身智能开发平台 <b style="color:var(--text-1)">CloudNova</b>，含开发态与运行态，涵盖数据准备、模型训练、仿真全流程</p>
+            <h4>具身智能专区</h4>
+            <p>全球首个全流程具身智能开发平台 <b style="color:var(--text-1)">CloudRobo</b>，含开发态与运行态，涵盖数据准备、模型训练、仿真全流程</p>
             <p style="margin-top:8px;font-size:12.5px;color:var(--text-3)">汇集 30+ 从业者数据与经验，联合 10+ 985 高校共建产业底座</p>
             <span class="pill pill-accent" style="margin-top:10px;display:inline-block">6月30日公测</span>
           </div>
           <div class="concept-box">
-            <h4>🏥 智慧医疗专区</h4>
+            <h4>智慧医疗专区</h4>
             <p>与瑞金医院合作推出 <b style="color:var(--text-1)">REPASS 病理检测大模型</b>，已覆盖全国 18 座城市、26 家基层医院</p>
             <p style="margin-top:8px;font-size:12.5px;color:var(--text-3)">提升病理诊断效率，消弭资源鸿沟，解决基层病理难题，实现 AI 普惠</p>
             <span class="pill pill-accent" style="margin-top:10px;display:inline-block">6月30日新版上线</span>
           </div>
           <div class="concept-box">
-            <h4>🏭 智能制造专区</h4>
+            <h4>智能制造专区</h4>
             <p>集成工业智能平台 <b style="color:var(--text-1)">IDME</b>，使能新材料研发筛选、电子电路设计等高效云上业务</p>
             <p style="margin-top:8px;font-size:12.5px;color:var(--text-3)">沉淀行业原子级能力，与伙伴共建"所愿皆可造"的制造AI生态</p>
           </div>
           <div class="concept-box">
-            <h4>🔬 科学计算专区</h4>
+            <h4>科学计算专区</h4>
             <p>集成 <b style="color:var(--text-1)">天酬求解器</b>（获国际多项大奖）与 <b style="color:var(--text-1)">盘古气象大模型</b>（获国家多项奖励）
             </p>
             <p style="margin-top:8px;font-size:12.5px;color:var(--text-3)">服务科研机构和高校，加速科学发现；已与南方航空合作提升航线运营效率</p>
@@ -1252,7 +1283,7 @@
           <li><b>开展内部 AI 场景梳理</b>&ensp;围绕业务流程、文档处理、数据分析、运维管理等方向，识别可引入智能体的高频场景</li>
           <li><b>关注 Agentic Infra 和混合云路线</b>&ensp;对涉及敏感数据和核心流程的场景，优先研究本地智能体运行与云端 MaaS 协同的混合架构</li>
           <li><b>跟踪 ModelArts Next、RLaaS 和模型路由</b>&ensp;重点关注行业场景调优、模型调度降本、企业级可观测等方面的实际效果</li>
-          <li><b>评估 AgentArts、Coderus 和智果园</b>&ensp;研判是否适合用于内部智能体开发、代码辅助、流程自动化或业务系统集成</li>
+          <li><b>评估 AgentArts、CodeArts和智果园</b>&ensp;研判是否适合用于内部智能体开发、代码辅助、流程自动化或业务系统集成</li>
           <li><b>强化数据治理和安全体系建设</b>&ensp;提前规划知识库、权限边界、密钥管理、审计留痕和敏感数据规范</li>
           <li><b>持续关注行业 AI 梦工厂专区</b>&ensp;根据本单位业务方向，关注医疗、制造、科研等专区是否沉淀出可复用的案例和方案</li>
         </ol>
@@ -1264,9 +1295,9 @@
               style="font-size:11px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px">
               近期可跟进节点</div>
             <div style="font-size:12.5px;color:var(--text-2);line-height:1.7">
-              6/30 CloudNova 公测<br>
+              6/30 CloudRobo 公测<br>
               6/30 新一代医疗AI平台<br>
-              7/30 Coderus 海外公测
+              7/30 CodeArts海外公测
             </div>
           </div>
           <div
